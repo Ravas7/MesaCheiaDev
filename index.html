@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesa Cheia - Conectando corações</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="heart">❤️</span>
+                <span class="logo-text">Mesa Cheia</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link active">Início</a>
+                <a href="ongs.html" class="nav-link">ONGs</a>
+                <a href="#" class="nav-link">Sobre</a>
+                <a href="contato.html" class="nav-link">Contato</a>
+                <button class="btn-donate">Doe Agora</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Mesa Cheia<br>
+                        <span class="hero-subtitle">Conectando corações</span>
+                    </h1>
+                    <p class="hero-description">
+                        Facilitamos doações para ONGs que combatem a fome em Salvador. 
+                        Juntos, podemos garantir que nenhuma mesa fique vazia.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">
+                            <span class="heart">❤️</span>
+                            Doe Agora
+                        </button>
+                        <button class="btn-secondary" onclick="window.location.href='ongs.html'">
+                            Conhecer ONGs
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="doecomida.png" alt="Pessoas compartilhando comida">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">12+</div>
+                    <div class="stat-label">ONGs Parceiras</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Famílias Atendidas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Refeições/Mês</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured ONGs Section -->
+    <section class="featured-ongs">
+        <div class="container">
+            <h2 class="section-title">ONGs em <span class="highlight">Destaque</span></h2>
+            <p class="section-subtitle">
+                Conheça algumas das organizações que estão fazendo a diferença no combate à fome em Salvador
+            </p>
+            
+            <div class="ongs-grid">
+                <div class="ong-card">
+                    <div class="ong-image">
+                        <img src="logolbv1.img" alt="Legião da Boa Vontade - LBV">
+                        <span class="badge">Destaque</span>
+                    </div>
+                    <div class="ong-content">
+                        <h3 class="ong-title">Legião da Boa Vontade - LBV</h3>
+                        <p class="ong-description">
+                            Para famílias que sofrem com insegurança alimentar, o Natal se transforma em um lembrete da desigualdade. Ajude a mudar isso!
+
+                        </p>
+                        <div class="ong-location">
+                            📍 Unid. Ribeira: Av. Porto dos Mastros, 19
+                        </div>
+                        <div class="ong-actions">
+                            <button class="btn-donate-small">Doar Agora</button>
+                            <button class="btn-link" onclick="openOngDetail('legiao-boavontade')">Ver mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ong-card">
+                    <div class="ong-image">
+                        <img src="/placeholder.svg?height=200&width=300" alt="Mesa Solidária da Bahia">
+                        <span class="badge">Destaque</span>
+                    </div>
+                    <div class="ong-content">
+                        <h3 class="ong-title">Mesa Solidária da Bahia</h3>
+                        <p class="ong-description">
+                            Rede de voluntários que arrecada e distribui alimentos em bairros periféricos de Salvador.
+                        </p>
+                        <div class="ong-location">
+                            📍 Subúrbio Ferroviário, Salvador - BA
+                        </div>
+                        <div class="ong-actions">
+                            <button class="btn-donate-small">Doar Agora</button>
+                            <button class="btn-link" onclick="openOngDetail('mesa-solidaria')">Ver mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ong-card">
+                    <div class="ong-image">
+                        <img src="/placeholder.svg?height=200&width=300" alt="Prato Cheio Salvador">
+                        <span class="badge">Destaque</span>
+                    </div>
+                    <div class="ong-content">
+                        <h3 class="ong-title">Prato Cheio Salvador</h3>
+                        <p class="ong-description">
+                            ONG que oferece refeições gratuitas em restaurantes populares e distribui cestas básicas.
+                        </p>
+                        <div class="ong-location">
+                            📍 Centro Histórico, Salvador - BA
+                        </div>
+                        <div class="ong-actions">
+                            <button class="btn-donate-small">Doar Agora</button>
+                            <button class="btn-link" onclick="openOngDetail('prato-cheio')">Ver mais</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">O que nossos <span class="highlight">doadores</span> dizem</h2>
+            <p class="section-subtitle">
+                Histórias reais de pessoas que fazem parte da nossa corrente do bem
+            </p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Ver o impacto direto das minhas doações nas famílias de Salvador me emociona. 
+                        A plataforma Mesa Cheia me dá a confiança de que cada real está chegando onde precisa."
+                    </p>
+                    <div class="testimonial-author">
+                        <img src="/placeholder.svg?height=40&width=40" alt="Maria Silva">
+                        <div>
+                            <div class="author-name">Maria Silva</div>
+                            <div class="author-role">Doadora há 2 anos</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Incrível como é fácil fazer a diferença! Em poucos cliques consigo ajudar ONGs sérias 
+                        que realmente estão transformando vidas. Recomendo a todos!"
+                    </p>
+                    <div class="testimonial-author">
+                        <img src="/placeholder.svg?height=40&width=40" alt="João Santos">
+                        <div>
+                            <div class="author-name">João Santos</div>
+                            <div class="author-role">Voluntário e doador</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Minha doação recorrente me permite contribuir continuamente. 
+                        É gratificante saber que estou ajudando a construir um futuro sem fome em Salvador."
+                    </p>
+                    <div class="testimonial-author">
+                        <img src="/placeholder.svg?height=40&width=40" alt="Ana Costa">
+                        <div>
+                            <div class="author-name">Ana Costa</div>
+                            <div class="author-role">Doadora mensal</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonials-footer">
+                <span class="highlight">+500</span> pessoas já fazem parte dessa corrente
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
